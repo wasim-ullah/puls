@@ -71,7 +71,7 @@ export default function Profile() {
             </div>
           </div>
           <div className="stack gap-8" style={{ alignItems: 'flex-start' }}>
-            <div className="row gap-8" style={{ height: 44, padding: '0 6px 0 16px', borderRadius: 999, background: '#fff', border: '1px solid var(--line)' }}>
+            <div className="row gap-8" style={{ height: 44, padding: '0 6px 0 16px', borderRadius: 0, background: 'var(--surface-2)', border: '1px solid var(--line)' }}>
               <span className="mono small">{SITE_HOST}/<b style={{ fontWeight: 500 }}>@{profile.username}</b></span>
               <button type="button" className="btn btn-sm btn-light icon-btn" style={{ width: 32, height: 32 }} aria-label="Copy profile link" onClick={copy}>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a1 1 0 0 1 1-1h9" /></svg>

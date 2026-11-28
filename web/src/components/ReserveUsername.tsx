@@ -25,9 +25,9 @@ export default function ReserveUsername({ dark = false, autoFocus = false }: { d
   const [error, setError] = useState<string | null>(null);
   const { name, status } = useUsernameStatus(raw, profile?.username);
 
-  const muted = dark ? '#A3A39C' : 'var(--muted)';
-  const good = dark ? '#7FD3A4' : 'var(--good)';
-  const bad = dark ? '#FF9B8A' : 'var(--bad)';
+  const muted = dark ? 'rgba(255,255,255,.8)' : 'var(--muted)';
+  const good = dark ? '#fff' : 'var(--good)';
+  const bad = dark ? '#FFE1DE' : 'var(--bad)';
 
   async function onName(e: FormEvent) {
     e.preventDefault();

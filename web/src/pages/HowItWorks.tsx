@@ -47,7 +47,7 @@ export default function HowItWorks() {
         <div className="cta-dark" style={{ marginTop: 72 }}>
           <div className="stack gap-12" style={{ flex: '1 1 420px' }}>
             <h2 className="h-lg">Get your username before someone else does.</h2>
-            <p style={{ color: '#B5B5AE' }}>Free while in early access. <Link to="/explore" style={{ textDecoration: 'underline' }}>See what others have posted.</Link></p>
+            <p style={{ color: 'rgba(255,255,255,.85)' }}>Free while in early access. <Link to="/explore" style={{ textDecoration: 'underline' }}>See what others have posted.</Link></p>
           </div>
           <div style={{ flex: '1 1 420px' }}><ReserveUsername dark /></div>
         </div>

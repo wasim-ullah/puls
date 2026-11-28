@@ -105,7 +105,7 @@ export default function Admin() {
             {work.length === 0 && <p className="muted" style={{ padding: 16 }}>No work found.</p>}
             {work.map((w) => (
               <div key={w.id} className="row gap-16" style={{ padding: '14px 0', borderBottom: '1px solid var(--line)', alignItems: 'center', flexWrap: 'wrap' }}>
-                <div className="mini" style={{ width: 96, aspectRatio: '4 / 3', borderRadius: 10, overflow: 'hidden', background: '#E6E6E1', flex: 'none' }}>
+                <div className="mini" style={{ width: 96, aspectRatio: '4 / 3', borderRadius: 10, overflow: 'hidden', background: 'var(--card)', flex: 'none' }}>
                   {w.cover_path && <img src={publicUrl('work-media', w.cover_path)} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />}
                 </div>
                 <div style={{ flex: '1 1 240px', minWidth: 0 }}>
